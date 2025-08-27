@@ -1,0 +1,2 @@
+# git-ready-workshop
+Trial
